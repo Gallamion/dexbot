@@ -1,0 +1,35 @@
+import json
+
+type_translation = {
+    "normal": "normal",
+    "fire": "fogo",
+    "water": "água",
+    "electric": "elétrico",
+    "grass": "grama",
+    "ice": "gelo",
+    "fighting": "lutador",
+    "poison": "veneno",
+    "ground": "terra",
+    "flying": "voador",
+    "psychic": "psíquico",
+    "bug": "inseto",
+    "rock": "pedra",
+    "ghost": "fantasma",
+    "dragon": "dragão",
+    "dark": "sombrio",
+    "steel": "aço",
+    "fairy": "fada"
+}
+
+
+with open("pokemon_dados.json", "r", encoding="utf-8") as f:
+    pokemon_data = json.load(f)
+
+for name, data in pokemon_data.items():
+    data["tipos"] = [type_translation.get(t, t) for t in data.get("tipos", [])]
+    data["fraquezas"] = [type_translation.get(w, w) for w in data.get("fraquezas", [])]
+
+with open("pokemon_dados.json", "w", encoding="utf-8") as f:
+    json.dump(pokemon_data, f, ensure_ascii=False, indent=4)
+
+print("Atualizado com sucesso!")

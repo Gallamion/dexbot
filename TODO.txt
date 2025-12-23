@@ -1,0 +1,3 @@
+-- adicionar habilidades
+-- mudar background por tipos
+-- deixar o texto de fala mais legível

@@ -1,0 +1,1130 @@
+{
+    "stench": {
+        "original": "This Pokémon's damaging moves have a 10% chance to make the target flinch with each hit if they do not already cause flinching as a secondary effect. This ability does not stack with a held item. Overworld: The wild encounter rate is halved while this Pokémon is first in the party.",
+        "traduzido": "Os golpes ofensivos deste Pokémon têm 10% de chance de fazer o alvo flinchar a cada acerto, caso já não causem flinch como efeito secundário. Essa habilidade não se acumula com itens segurados. No mundo externo, a taxa de encontros com Pokémon selvagens é reduzida pela metade quando este Pokémon está em primeiro na equipe."
+    },
+    "drizzle": {
+        "original": "When this Pokémon enters battle, it summons rain. The rain lasts for 5 turns. If a Pokémon with Drizzle enters battle while the weather is already rain, the effect is renewed.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele invoca chuva. A chuva dura 5 turnos. Se um Pokémon com Drizzle entrar em campo enquanto já estiver chovendo, o efeito é renovado."
+    },
+    "speed boost": {
+        "original": "This Pokémon's Speed stat is boosted by 1 stage at the end of each full turn on the field.",
+        "traduzido": "O status de Velocidade deste Pokémon é aumentado em 1 estágio ao final de cada turno completo em campo."
+    },
+    "battle armor": {
+        "original": "This Pokémon is protected from critical hits.",
+        "traduzido": "Este Pokémon está protegido contra golpes críticos."
+    },
+    "sturdy": {
+        "original": "If this Pokémon is at full HP and would be knocked out by a single hit, it survives with 1 HP. Also protects against the One-Hit KO moves Fissure, Guillotine, Horn Drill, and Sheer Cold.",
+        "traduzido": "Se este Pokémon estiver com o HP cheio e for nocauteado por um único golpe, ele sobrevive com 1 de HP. Também protege contra os golpes de nocaute instantâneo Fissure, Guillotine, Horn Drill e Sheer Cold."
+    },
+    "damp": {
+        "original": "While this Pokémon is in battle, self destructing moves like Self-Destruct and Explosion will not work. Overworld: Prevents wild Pokémon from using Explosion or Self-Destruct.",
+        "traduzido": "Enquanto este Pokémon estiver em batalha, golpes de autodestruição como Self-Destruct e Explosion não funcionarão. No mundo externo, impede que Pokémon selvagens usem Explosion ou Self-Destruct."
+    },
+    "limber": {
+        "original": "This Pokémon cannot be paralyzed. Gaining this Ability while paralyzed cures it.",
+        "traduzido": "Este Pokémon não pode ser paralisado. Se adquirir essa habilidade enquanto estiver paralisado, ele será curado."
+    },
+    "sand veil": {
+        "original": "During a sandstorm, this Pokémon has 20% evasion and is immune to sandstorm damage. Overworld: If the lead Pokémon has this Ability, the chance of encountering a wild Pokémon in a sandstorm is halved.",
+        "traduzido": "Durante uma tempestade de areia, este Pokémon ganha 20% de evasão e é imune ao dano da tempestade. No mundo externo, se o Pokémon líder tiver essa habilidade, a chance de encontrar Pokémon selvagens durante a tempestade de areia é reduzida pela metade."
+    },
+    "static": {
+        "original": "If this Pokémon is hit by a move that makes contact, there is a 30% chance the attacker will become paralyzed. Overworld: If the lead Pokémon has this Ability, the chance of encountering Electric-type Pokémon increases.",
+        "traduzido": "Se este Pokémon for atingido por um golpe de contato, há 30% de chance de o atacante ser paralisado. No mundo externo, se o Pokémon líder tiver essa habilidade, a chance de encontrar Pokémon do tipo Elétrico aumenta."
+    },
+    "volt absorb": {
+        "original": "Whenever a move targeting this Pokémon deals Electric-type damage, it heals for 25% of its maximum HP instead.",
+        "traduzido": "Sempre que este Pokémon for alvo de um golpe do tipo Elétrico, ele recupera 25% do seu HP máximo em vez de sofrer dano."
+    },    
+    "water-absorb": {
+        "original": "Whenever a move targeting this Pokémon deals Water-type damage, it heals for 25% of its maximum HP instead.",
+        "traduzido": "Sempre que este Pokémon for alvo de um golpe do tipo Água, ele recupera 25% do seu HP máximo em vez de sofrer dano."
+    },
+    "oblivious": {
+        "original": "This Pokémon cannot be infatuated or taunted. Gaining this Ability while affected cures it.",
+        "traduzido": "Este Pokémon não pode ser apaixonado nem provocado. Se adquirir essa habilidade enquanto estiver afetado, ele será curado."
+    },
+    "cloud-nine": {
+        "original": "While this Pokémon is in battle, the effects of weather conditions are nullified.",
+        "traduzido": "Enquanto este Pokémon estiver em batalha, os efeitos das condições climáticas são anulados."
+    },
+    "compound-eyes": {
+        "original": "This Pokémon's moves have 30% more accuracy.",
+        "traduzido": "Os golpes deste Pokémon têm 30% mais precisão."
+    },
+    "insomnia": {
+        "original": "This Pokémon cannot fall asleep. Gaining this Ability while asleep cures it.",
+        "traduzido": "Este Pokémon não pode adormecer. Se adquirir essa habilidade enquanto estiver dormindo, ele será acordado."
+    },
+    "color-change": {
+        "original": "This Pokémon's type changes to match the type of the move that hits it.",
+        "traduzido": "O tipo deste Pokémon muda para o tipo do golpe que o atingir."
+    },
+    "immunity": {
+        "original": "This Pokémon cannot be poisoned. Gaining this Ability while poisoned cures it.",
+        "traduzido": "Este Pokémon não pode ser envenenado. Se adquirir essa habilidade enquanto estiver envenenado, ele será curado."
+    },
+    "flash-fire": {
+        "original": "This Pokémon is immune to Fire-type moves and raises its own Fire-type move power by 50% when hit by one.",
+        "traduzido": "Este Pokémon é imune a golpes do tipo Fogo e aumenta em 50% o poder de seus próprios golpes de Fogo ao ser atingido por um."
+    },
+    "shield-dust": {
+        "original": "This Pokémon is immune to the additional effects of moves.",
+        "traduzido": "Este Pokémon é imune aos efeitos adicionais dos golpes."
+    },
+    "own-tempo": {
+        "original": "This Pokémon cannot be confused. Gaining this Ability while confused cures it.",
+        "traduzido": "Este Pokémon não pode ficar confuso. Se adquirir essa habilidade enquanto estiver confuso, ele será curado."
+    },
+    "suction-cups": {
+        "original": "This Pokémon cannot be forced to switch out by another Pokémon's moves.",
+        "traduzido": "Este Pokémon não pode ser forçado a sair do campo por golpes de outros Pokémon."
+    },
+    "intimidate": {
+        "original": "When this Pokémon enters battle, it lowers the Attack of opposing Pokémon by 1 stage.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele reduz o Ataque dos Pokémon oponentes em 1 estágio."
+    },
+    "shadow-tag": {
+        "original": "Opponents cannot flee or switch out unless they are Ghost-type or have a move or Ability that allows switching.",
+        "traduzido": "Os oponentes não podem fugir nem ser trocados, a menos que sejam do tipo Fantasma ou tenham um golpe ou habilidade que permita a troca."
+    },
+    "rough-skin": {
+        "original": "If a move makes contact with this Pokémon, the attacker takes 1/8 of its maximum HP in damage.",
+        "traduzido": "Se um golpe de contato atingir este Pokémon, o atacante sofre dano equivalente a 1/8 do seu HP máximo."
+    },
+    "wonder-guard": {
+        "original": "This Pokémon can only be damaged by super-effective moves.",
+        "traduzido": "Este Pokémon só pode ser danificado por golpes super-efetivos."
+    },
+    "levitate": {
+        "original": "This Pokémon is immune to Ground-type moves.",
+        "traduzido": "Este Pokémon é imune a golpes do tipo Terra."
+    },
+    "effect-spore": {
+        "original": "If a move makes contact with this Pokémon, there is a 10% chance the attacker will be poisoned, paralyzed, or fall asleep.",
+        "traduzido": "Se um golpe de contato atingir este Pokémon, há 10% de chance de o atacante ser envenenado, paralisado ou adormecer."
+    },
+    "synchronize": {
+        "original": "If this Pokémon is burned, paralyzed, or poisoned by another Pokémon, that Pokémon also receives the status condition.",
+        "traduzido": "Se este Pokémon for queimado, paralisado ou envenenado por outro Pokémon, esse Pokémon também recebe a mesma condição de status."
+    },
+    "clear-body": {
+        "original": "This Pokémon's stats cannot be lowered by other Pokémon's moves or Abilities.",
+        "traduzido": "Os status deste Pokémon não podem ser reduzidos por golpes ou habilidades de outros Pokémon."
+    },
+    "natural-cure": {
+        "original": "This Pokémon's status conditions are cured when it switches out.",
+        "traduzido": "As condições de status deste Pokémon são curadas quando ele é retirado do campo."
+    },
+    "lightning-rod": {
+        "original": "This Pokémon draws Electric-type moves to itself. Electric moves targeting allies redirect to this Pokémon. Electric moves boost its Special Attack by 1 stage.",
+        "traduzido": "Este Pokémon atrai golpes do tipo Elétrico para si. Golpes Elétricos que mirariam aliados são redirecionados para ele. Golpes Elétricos aumentam seu Ataque Especial em 1 estágio."
+    },
+    "serene-grace": {
+        "original": "This Pokémon's moves have double the chance of their secondary effects occurring.",
+        "traduzido": "Os golpes deste Pokémon têm o dobro de chance de ativar seus efeitos secundários."
+    },
+    "swift-swim": {
+        "original": "This Pokémon's Speed is doubled in rain.",
+        "traduzido": "A Velocidade deste Pokémon é dobrada sob chuva."
+    },
+    "chlorophyll": {
+        "original": "This Pokémon's Speed is doubled in sunny weather.",
+        "traduzido": "A Velocidade deste Pokémon é dobrada sob clima ensolarado."
+    },
+    "illuminate": {
+        "original": "Overworld: If the lead Pokémon has this Ability, the chance of encountering a wild Pokémon increases.",
+        "traduzido": "No mundo externo, se o Pokémon líder tiver essa habilidade, a chance de encontrar Pokémon selvagens aumenta."
+    },
+    "trace": {
+        "original": "When this Pokémon enters battle, it copies an opponent's Ability.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele copia a habilidade de um oponente."
+    },
+    "huge-power": {
+        "original": "This Pokémon's Attack stat is doubled.",
+        "traduzido": "O status de Ataque deste Pokémon é dobrado."
+    },
+    "poison-point": {
+        "original": "If a move makes contact with this Pokémon, there is a 30% chance the attacker will be poisoned.",
+        "traduzido": "Se um golpe de contato atingir este Pokémon, há 30% de chance de o atacante ser envenenado."
+    },
+    "inner-focus": {
+        "original": "This Pokémon cannot flinch.",
+        "traduzido": "Este Pokémon não pode flinchar."
+    },
+    "magma-armor": {
+        "original": "This Pokémon cannot be frozen. Overworld: Pokémon eggs hatch twice as fast.",
+        "traduzido": "Este Pokémon não pode ser congelado. No mundo externo, ovos de Pokémon chocam duas vezes mais rápido."
+    },
+    "water-veil": {
+        "original": "This Pokémon cannot be burned.",
+        "traduzido": "Este Pokémon não pode ser queimado."
+    },
+    "magnet-pull": {
+        "original": "Prevents Steel-type Pokémon from fleeing or switching out.",
+        "traduzido": "Impede que Pokémon do tipo Aço fujam ou sejam trocados."
+    },
+    "soundproof": {
+        "original": "This Pokémon is immune to sound-based moves.",
+        "traduzido": "Este Pokémon é imune a golpes baseados em som."
+    },
+    "rain-dish": {
+        "original": "This Pokémon heals for 1/16 of its maximum HP each turn in rain.",
+        "traduzido": "Este Pokémon recupera 1/16 do seu HP máximo a cada turno sob chuva."
+    },
+    "sand-stream": {
+        "original": "When this Pokémon enters battle, it summons a sandstorm. The sandstorm lasts for 5 turns.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele invoca uma tempestade de areia. A tempestade dura 5 turnos."
+    },
+    "shed-skin": {
+        "original": "This Pokémon has a 33% chance to cure its status conditions at the end of each turn.",
+        "traduzido": "Este Pokémon tem 33% de chance de curar suas condições de status ao final de cada turno."
+    },
+    "guts": {
+        "original": "This Pokémon's Attack is 50% higher when it has a major status condition.",
+        "traduzido": "O Ataque deste Pokémon é 50% maior quando ele está com uma condição de status principal."
+    },
+    "marvel-scale": {
+        "original": "This Pokémon's Defense is 50% higher when it has a major status condition.",
+        "traduzido": "A Defesa deste Pokémon é 50% maior quando ele está com uma condição de status principal."  
+    },
+    "liquid-ooze": {
+        "original": "When a move steals HP from this Pokémon, the attacker loses the HP instead.",
+        "traduzido": "Quando um golpe tenta roubar HP deste Pokémon, o atacante perde esse HP em vez de recuperá-lo."
+    },
+    "overgrow": {
+        "original": "When this Pokémon has 1/3 or less of its HP remaining, its Grass-type moves do 50% more damage.",
+        "traduzido": "Quando este Pokémon tem 1/3 ou menos de seu HP restante, seus golpes do tipo Grama causam 50% mais dano."
+    },
+    "blaze": {
+        "original": "When this Pokémon has 1/3 or less of its HP remaining, its Fire-type moves do 50% more damage.",
+        "traduzido": "Quando este Pokémon tem 1/3 ou menos de seu HP restante, seus golpes do tipo Fogo causam 50% mais dano."
+    },
+    "torrent": {
+        "original": "When this Pokémon has 1/3 or less of its HP remaining, its Water-type moves do 50% more damage.",
+        "traduzido": "Quando este Pokémon tem 1/3 ou menos de seu HP restante, seus golpes do tipo Água causam 50% mais dano."
+    },
+    "swarm": {
+        "original": "When this Pokémon has 1/3 or less of its HP remaining, its Bug-type moves do 50% more damage.",
+        "traduzido": "Quando este Pokémon tem 1/3 ou menos de seu HP restante, seus golpes do tipo Inseto causam 50% mais dano."
+    },
+    "rock-head": {
+        "original": "This Pokémon does not take recoil damage from its own moves.",
+        "traduzido": "Este Pokémon não sofre dano de recuo ao usar seus próprios golpes."
+    },
+    "drought": {
+        "original": "When this Pokémon enters battle, it summons sunny weather. The sunlight lasts for 5 turns.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele invoca clima ensolarado. A luz solar dura 5 turnos."
+    },
+    "arena-trap": {
+        "original": "Opponents cannot flee or switch out unless they are Flying-type or have a move or Ability that allows switching.",
+        "traduzido": "Os oponentes não podem fugir nem ser trocados, a menos que sejam do tipo Voador ou tenham um golpe ou habilidade que permita a troca."
+    },
+    "vital-spirit": {
+        "original": "This Pokémon cannot fall asleep. Gaining this Ability while asleep cures it. Overworld: Increases the chance of encountering higher-level Pokémon.",
+        "traduzido": "Este Pokémon não pode adormecer. Se adquirir essa habilidade enquanto estiver dormindo, ele será acordado. No mundo externo, aumenta a chance de encontrar Pokémon de nível mais alto."
+    },
+    "white-smoke": {
+        "original": "This Pokémon's stats cannot be lowered by other Pokémon's moves or Abilities. Overworld: Prevents wild Pokémon from lowering stats.",
+        "traduzido": "Os status deste Pokémon não podem ser reduzidos por golpes ou habilidades de outros Pokémon. No mundo externo, impede que Pokémon selvagens reduzam os status."
+    },
+    "pure-power": {
+        "original": "This Pokémon's Attack stat is doubled.",
+        "traduzido": "O status de Ataque deste Pokémon é dobrado."
+    },
+    "shell-armor": {
+        "original": "This Pokémon is protected from critical hits.",
+        "traduzido": "Este Pokémon está protegido contra golpes críticos."
+    },
+    "air-lock": {
+        "original": "While this Pokémon is in battle, the effects of weather conditions are nullified.",
+        "traduzido": "Enquanto este Pokémon estiver em batalha, os efeitos das condições climáticas são anulados."
+    },
+    "tangled-feet": {
+        "original": "This Pokémon's evasion is doubled while confused.",
+        "traduzido": "A evasão deste Pokémon é dobrada enquanto ele estiver confuso."
+    },
+    "motor-drive": {
+        "original": "This Pokémon takes no damage from Electric-type moves and raises its Speed by 1 stage when hit by one.",
+        "traduzido": "Este Pokémon não sofre dano de golpes do tipo Elétrico e aumenta sua Velocidade em 1 estágio ao ser atingido por um."
+    },
+    "rivalry": {
+        "original": "This Pokémon deals 25% more damage to Pokémon of the same gender, and 25% less to Pokémon of the opposite gender.",
+        "traduzido": "Este Pokémon causa 25% mais dano a Pokémon do mesmo gênero e 25% menos dano a Pokémon do gênero oposto."
+    },
+    "steadfast": {
+        "original": "Whenever this Pokémon flinches, its Speed is raised by 1 stage.",
+        "traduzido": "Sempre que este Pokémon flinchar, sua Velocidade aumenta em 1 estágio."
+    },
+    "snow-cloak": {
+        "original": "During hail, this Pokémon has 20% evasion and is immune to hail damage.",
+        "traduzido": "Durante granizo, este Pokémon ganha 20% de evasão e é imune ao dano do granizo."
+    },
+    "gluttony": {
+        "original": "This Pokémon eats held Berries when its HP drops to 50%, rather than the usual 25%.",
+        "traduzido": "Este Pokémon consome Berries seguradas quando seu HP cai para 50%, em vez dos habituais 25%."  
+    },        
+    "anger-point": {
+        "original": "If this Pokémon is hit by a critical hit, its Attack is raised to maximum.",
+        "traduzido": "Se este Pokémon for atingido por um golpe crítico, seu Ataque é elevado ao máximo."
+    },
+    "unburden": {
+        "original": "This Pokémon's Speed is doubled once it loses its held item.",
+        "traduzido": "A Velocidade deste Pokémon é dobrada assim que ele perde o item segurado."
+    },
+    "heatproof": {
+        "original": "This Pokémon takes half as much damage from Fire-type moves. It is also immune to the burn status condition.",
+        "traduzido": "Este Pokémon recebe metade do dano de golpes do tipo Fogo e é imune à condição de queimadura."
+    },
+    "simple": {
+        "original": "When this Pokémon's stat stages are changed, the effect is doubled.",
+        "traduzido": "Quando os estágios de status deste Pokémon são alterados, o efeito é dobrado."
+    },
+    "dry-skin": {
+        "original": "This Pokémon takes 25% more damage from Fire-type moves, heals 25% from Water-type moves, and heals 1/8 HP each turn in rain. It loses 1/8 HP each turn in sun.",
+        "traduzido": "Este Pokémon recebe 25% mais dano de golpes do tipo Fogo, cura 25% ao ser atingido por golpes do tipo Água, e recupera 1/8 do HP por turno sob chuva. Perde 1/8 do HP por turno sob sol."
+    },
+    "download": {
+        "original": "This Pokémon compares an opponent's Defense and Special Defense stats and raises its Attack or Special Attack by 1 stage, whichever corresponds to the lower stat.",
+        "traduzido": "Este Pokémon compara os status de Defesa e Defesa Especial do oponente e aumenta seu Ataque ou Ataque Especial em 1 estágio, conforme o menor valor."
+    },
+    "iron-fist": {
+        "original": "This Pokémon's punching moves do 20% more damage.",
+        "traduzido": "Os golpes de soco deste Pokémon causam 20% mais dano."
+    },
+    "poison-heal": {
+        "original": "This Pokémon is healed by 1/8 of its maximum HP each turn while poisoned, instead of taking damage.",
+        "traduzido": "Este Pokémon recupera 1/8 do seu HP máximo por turno enquanto estiver envenenado, em vez de sofrer dano."
+    },
+    "adaptability": {
+        "original": "This Pokémon's same-type attack bonus (STAB) is 2× instead of 1.5×.",
+        "traduzido": "O bônus de golpes do mesmo tipo (STAB) deste Pokémon é de 2× em vez de 1.5×."
+    },
+    "skill-link": {
+        "original": "This Pokémon always hits five times with its multi-strike moves.",
+        "traduzido": "Este Pokémon sempre acerta cinco vezes com seus golpes de múltiplos acertos."
+    },
+    "hydration": {
+        "original": "This Pokémon's status conditions are cured at the end of each turn in rain.",
+        "traduzido": "As condições de status deste Pokémon são curadas ao final de cada turno sob chuva."
+    },
+    "solar-power": {
+        "original": "This Pokémon's Special Attack is 50% higher in sunny weather, but it loses 1/8 of its maximum HP each turn.",
+        "traduzido": "O Ataque Especial deste Pokémon é 50% maior sob sol, mas ele perde 1/8 do HP máximo por turno."
+    },
+    "quick-feet": {
+        "original": "This Pokémon's Speed is 50% higher when it has a major status condition.",
+        "traduzido": "A Velocidade deste Pokémon é 50% maior quando ele está com uma condição de status principal."
+    },
+    "normalize": {
+        "original": "All moves used by this Pokémon become Normal-type and have their power increased by 20%.",
+        "traduzido": "Todos os golpes usados por este Pokémon se tornam do tipo Normal e têm seu poder aumentado em 20%."
+    },
+    "sniper": {
+        "original": "This Pokémon's critical hits do 2.25× damage instead of 1.5×.",
+        "traduzido": "Os golpes críticos deste Pokémon causam 2.25× de dano em vez de 1.5×."
+    },
+    "magic-guard": {
+        "original": "This Pokémon only takes damage from moves. It is immune to indirect damage.",
+        "traduzido": "Este Pokémon só sofre dano de golpes diretos. É imune a dano indireto."
+    },
+    "no-guard": {
+        "original": "All moves used by or against this Pokémon ignore accuracy and evasion checks.",
+        "traduzido": "Todos os golpes usados por ou contra este Pokémon ignoram checagens de precisão e evasão."
+    },
+    "stall": {
+        "original": "This Pokémon moves last in its priority bracket.",
+        "traduzido": "Este Pokémon sempre ataca por último dentro de sua faixa de prioridade."
+    },
+    "technician": {
+        "original": "This Pokémon's moves of 60 base power or less do 50% more damage.",
+        "traduzido": "Os golpes deste Pokémon com poder base de 60 ou menos causam 50% mais dano."
+    },
+    "leaf-guard": {
+        "original": "This Pokémon cannot be afflicted by major status conditions in sunny weather.",
+        "traduzido": "Este Pokémon não pode ser afetado por condições de status principais sob clima ensolarado."
+    },
+    "klutz": {
+        "original": "This Pokémon cannot use its held item.",
+        "traduzido": "Este Pokémon não pode usar o item que estiver segurando."
+    },
+    "mold-breaker": {
+        "original": "This Pokémon's moves ignore Abilities that could hinder or prevent them.",
+        "traduzido": "Os golpes deste Pokémon ignoram habilidades que poderiam impedir ou atrapalhar seus efeitos."
+    },
+    "super-luck": {
+        "original": "This Pokémon's critical hit rate is one stage higher than normal.",
+        "traduzido": "A taxa de golpes críticos deste Pokémon é aumentada em um estágio."
+    },
+    "aftermath": {
+        "original": "If this Pokémon is knocked out by a move that makes contact, the attacker loses 1/4 of its maximum HP.",
+        "traduzido": "Se este Pokémon for nocauteado por um golpe de contato, o atacante perde 1/4 do seu HP máximo."
+    },
+    "anticipation": {
+        "original": "When this Pokémon enters battle, it shudders if any opponent has a super-effective or OHKO move.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele se estremece se algum oponente tiver um golpe super-efetivo ou de nocaute instantâneo."
+    },
+    "forewarn": {
+        "original": "When this Pokémon enters battle, it reveals the move with the highest power among the opponents.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele revela o golpe de maior poder entre os oponentes."
+    },
+    "unaware": {
+        "original": "This Pokémon ignores other Pokémon's stat changes when taking or doing damage.",
+        "traduzido": "Este Pokémon ignora alterações de status dos outros Pokémon ao causar ou receber dano."
+    },
+    "tinted-lens": {
+        "original": "This Pokémon deals double damage with not-very-effective moves.",
+        "traduzido": "Este Pokémon causa dano dobrado com golpes pouco eficazes."
+    },
+    "filter": {
+        "original": "This Pokémon takes 25% less damage from super-effective moves.",
+        "traduzido": "Este Pokémon recebe 25% menos dano de golpes super-efetivos."
+    },
+    "slow-start": {
+        "original": "For five turns after entering battle, this Pokémon's Attack and Speed stats are halved.",
+        "traduzido": "Durante cinco turnos após entrar em batalha, os status de Ataque e Velocidade deste Pokémon são reduzidos pela metade."
+    },
+    "scrappy": {
+        "original": "This Pokémon can hit Ghost-type Pokémon with Normal- and Fighting-type moves.",
+        "traduzido": "Este Pokémon pode atingir Pokémon do tipo Fantasma com golpes dos tipos Normal e Lutador."
+    },
+    "storm-drain": {
+        "original": "This Pokémon draws all Water-type moves to itself. Water moves boost its Special Attack by 1 stage.",
+        "traduzido": "Este Pokémon atrai todos os golpes do tipo Água para si. Golpes de Água aumentam seu Ataque Especial em 1 estágio."
+    },
+    "ice-body": {
+        "original": "This Pokémon heals for 1/16 of its maximum HP each turn during hail.",
+        "traduzido": "Este Pokémon recupera 1/16 do seu HP máximo por turno durante granizo."
+    },
+    "solid-rock": {
+        "original": "This Pokémon takes 25% less damage from super-effective moves.",
+        "traduzido": "Este Pokémon recebe 25% menos dano de golpes super-efetivos."
+    },
+    "snow-warning": {
+        "original": "When this Pokémon enters battle, it summons hail. The hail lasts for 5 turns.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele invoca granizo. O efeito dura 5 turnos."
+    },
+    "honey-gather": {
+        "original": "Overworld: May collect Honey after battle.",
+        "traduzido": "No mundo externo, pode coletar Mel após batalhas."
+    },
+    "frisk": {
+        "original": "When this Pokémon enters battle, it reveals an opponent's held item.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele revela o item segurado por um oponente."
+    },
+    "reckless": {
+        "original": "This Pokémon's moves that have recoil or crash damage do 20% more damage.",
+        "traduzido": "Os golpes deste Pokémon que causam recuo ou dano por colisão causam 20% mais dano."  
+    },
+    "multitype": {
+        "original": "Changes the Pokémon's type to match the Plate or Z-Crystal it holds.",
+        "traduzido": "Muda o tipo do Pokémon para combinar com a Placa ou Z-Cristal que ele estiver segurando."
+    },
+    "flower-gift": {
+        "original": "Raises allies' Attack and Special Defense by 50% in sunny weather.",
+        "traduzido": "Aumenta em 50% o Ataque e a Defesa Especial dos aliados sob clima ensolarado."
+    },
+    "bad-dreams": {
+        "original": "Damages sleeping opposing Pokémon for 1/8 of their maximum HP each turn.",
+        "traduzido": "Causa dano equivalente a 1/8 do HP máximo por turno em Pokémon oponentes que estiverem dormindo."
+    },
+    "pickpocket": {
+        "original": "Steals an item from a Pokémon it hits with a contact move.",
+        "traduzido": "Rouba um item de um Pokémon ao acertá-lo com um golpe de contato."
+    },
+    "sheer-force": {
+        "original": "Removes additional effects from moves and increases their power by 30%.",
+        "traduzido": "Remove os efeitos adicionais dos golpes e aumenta seu poder em 30%."
+    },
+    "contrary": {
+        "original": "Inverts all stat changes.",
+        "traduzido": "Inverte todas as alterações de status."
+    },
+    "unnerve": {
+        "original": "Prevents opposing Pokémon from eating held Berries.",
+        "traduzido": "Impede que os Pokémon oponentes consumam Berries seguradas."
+    },
+    "defiant": {
+        "original": "Raises Attack by 2 stages when any stat is lowered by an opponent.",
+        "traduzido": "Aumenta o Ataque em 2 estágios quando qualquer status é reduzido por um oponente."
+    },
+    "defeatist": {
+        "original": "Halves Attack and Special Attack when HP drops below 50%.",
+        "traduzido": "Reduz pela metade o Ataque e o Ataque Especial quando o HP cai abaixo de 50%."
+    },
+    "cursed-body": {
+        "original": "May disable a move used on the Pokémon.",
+        "traduzido": "Pode inutilizar um golpe usado contra o Pokémon."
+    },
+    "healer": {
+        "original": "May heal an ally's status condition.",
+        "traduzido": "Pode curar uma condição de status de um aliado."
+    },
+    "friend-guard": {
+        "original": "Reduces damage done to allies.",
+        "traduzido": "Reduz o dano causado aos aliados."
+    },
+    "weak-armor": {
+        "original": "Lowers Defense and raises Speed when hit by a physical move.",
+        "traduzido": "Reduz a Defesa e aumenta a Velocidade ao ser atingido por um golpe físico."
+    },
+    "heavy-metal": {
+        "original": "Doubles the Pokémon's weight.",
+        "traduzido": "Dobra o peso do Pokémon."
+    },
+    "light-metal": {
+        "original": "Halves the Pokémon's weight.",
+        "traduzido": "Reduz pela metade o peso do Pokémon."
+    },
+    "multiscale": {
+        "original": "Reduces damage when HP is full.",
+        "traduzido": "Reduz o dano recebido quando o HP está cheio."
+    },
+    "toxic-boost": {
+        "original": "Increases Attack by 50% when poisoned.",
+        "traduzido": "Aumenta o Ataque em 50% quando está envenenado."
+    },
+    "flare-boost": {
+        "original": "Increases Special Attack by 50% when burned.",
+        "traduzido": "Aumenta o Ataque Especial em 50% quando está queimado."
+    },
+    "harvest": {
+        "original": "May restore a consumed Berry.",
+        "traduzido": "Pode restaurar uma Berry consumida."
+    },    
+    "telepathy": {
+        "original": "This Pokémon does not take damage from allies' moves.",
+        "traduzido": "Este Pokémon não sofre dano de golpes usados por aliados."
+    },
+    "moody": {
+        "original": "Raises one stat and lowers another at random every turn.",
+        "traduzido": "Aumenta um status e reduz outro aleatoriamente a cada turno."
+    },
+    "overcoat": {
+        "original": "Protects against damage from weather and powder moves.",
+        "traduzido": "Protege contra dano causado por clima e golpes de pó."
+    },
+    "poison-touch": {
+        "original": "May poison targets when the Pokémon uses a contact move.",
+        "traduzido": "Pode envenenar o alvo quando o Pokémon usa um golpe de contato."
+    },
+    "regenerator": {
+        "original": "Restores 1/3 of maximum HP when the Pokémon switches out.",
+        "traduzido": "Recupera 1/3 do HP máximo quando o Pokémon é retirado do campo."
+    },
+    "big-pecks": {
+        "original": "Prevents Defense from being lowered.",
+        "traduzido": "Impede que a Defesa seja reduzida."
+    },
+    "sand-rush": {
+        "original": "Doubles Speed in a sandstorm.",
+        "traduzido": "Dobra a Velocidade durante tempestades de areia."
+    },
+    "wonder-skin": {
+        "original": "Makes status moves more likely to miss.",
+        "traduzido": "Faz com que golpes de status tenham mais chance de errar."
+    },
+    "analytic": {
+        "original": "Boosts move power when the Pokémon moves last.",
+        "traduzido": "Aumenta o poder dos golpes quando o Pokémon ataca por último."
+    },
+    "illusion": {
+        "original": "Appears as the last Pokémon in the party until hit.",
+        "traduzido": "Assume a aparência do último Pokémon da equipe até ser atingido."
+    },
+    "imposter": {
+        "original": "Transforms into the opposing Pokémon upon entering battle.",
+        "traduzido": "Transforma-se no Pokémon oponente ao entrar em batalha."
+    },
+    "infiltrator": {
+        "original": "Passes through the opposing Pokémon's barriers, substitutes, and screens.",
+        "traduzido": "Ignora barreiras, substitutos e telas do Pokémon oponente."
+    },
+    "mummy": {
+        "original": "Contact with this Pokémon changes the attacker's Ability to Mummy.",
+        "traduzido": "Golpes de contato com este Pokémon mudam a habilidade do atacante para Mummy."
+    },
+    "moxie": {
+        "original": "Boosts Attack after knocking out any Pokémon.",
+        "traduzido": "Aumenta o Ataque após nocautear qualquer Pokémon."
+    },
+    "justified": {
+        "original": "Raises Attack when hit by a Dark-type move.",
+        "traduzido": "Aumenta o Ataque ao ser atingido por um golpe do tipo Sombrio."
+    },
+    "rattled": {
+        "original": "Raises Speed when hit by a Bug-, Ghost-, or Dark-type move.",
+        "traduzido": "Aumenta a Velocidade ao ser atingido por golpes dos tipos Inseto, Fantasma ou Sombrio."
+    },
+    "magic-bounce": {
+        "original": "Reflects status moves back to the attacker.",
+        "traduzido": "Reflete golpes de status de volta para o atacante."
+    },
+    "sap-sipper": {
+        "original": "Boosts Attack when hit by a Grass-type move.",
+        "traduzido": "Aumenta o Ataque ao ser atingido por um golpe do tipo Grama."
+    },
+    "prankster": {
+        "original": "Gives priority to status moves.",
+        "traduzido": "Concede prioridade aos golpes de status."
+    },    
+    "sand-force": {
+        "original": "Boosts the power of Rock-, Ground-, and Steel-type moves in a sandstorm.",
+        "traduzido": "Aumenta o poder dos golpes dos tipos Rocha, Terra e Aço durante tempestades de areia."
+    },
+    "iron-barbs": {
+        "original": "If a move makes contact with this Pokémon, the attacker takes 1/8 of its maximum HP in damage.",
+        "traduzido": "Se um golpe de contato atingir este Pokémon, o atacante sofre dano equivalente a 1/8 do seu HP máximo."
+    },
+    "zen-mode": {
+        "original": "Changes the Pokémon's form when its HP drops below half.",
+        "traduzido": "Muda a forma do Pokémon quando seu HP cai abaixo da metade."
+    },
+    "victory-star": {
+        "original": "Raises the accuracy of this Pokémon and its allies.",
+        "traduzido": "Aumenta a precisão deste Pokémon e de seus aliados."
+    },
+    "turboblaze": {
+        "original": "Moves can be used regardless of the target's Ability.",
+        "traduzido": "Permite que os golpes sejam usados independentemente da habilidade do alvo."
+    },
+    "teravolt": {
+        "original": "Moves can be used regardless of the target's Ability.",
+        "traduzido": "Permite que os golpes sejam usados independentemente da habilidade do alvo."
+    },
+    "aroma-veil": {
+        "original": "Protects allies from moves that limit their move choices.",
+        "traduzido": "Protege aliados de golpes que limitam suas opções de ataque."
+    },
+    "flower-veil": {
+        "original": "Prevents lowering of ally Grass-type Pokémon's stats.",
+        "traduzido": "Impede que os status de aliados do tipo Grama sejam reduzidos."
+    },
+    "cheek-pouch": {
+        "original": "Restores HP when the Pokémon eats a Berry.",
+        "traduzido": "Restaura HP quando o Pokémon consome uma Berry."
+    },
+    "protean": {
+        "original": "Changes the Pokémon's type to the type of the move it's using.",
+        "traduzido": "Muda o tipo do Pokémon para o tipo do golpe que ele estiver usando."
+    },
+    "fur-coat": {
+        "original": "Halves damage from physical moves.",
+        "traduzido": "Reduz pela metade o dano de golpes físicos."
+    },
+    "magician": {
+        "original": "Steals the target's held item when the Pokémon uses a move.",
+        "traduzido": "Rouba o item segurado pelo alvo quando o Pokémon usa um golpe."
+    },
+    "bulletproof": {
+        "original": "Protects the Pokémon from ball and bomb moves.",
+        "traduzido": "Protege o Pokémon contra golpes do tipo bola ou bomba."
+    },
+    "competitive": {
+        "original": "Raises Special Attack when a stat is lowered.",
+        "traduzido": "Aumenta o Ataque Especial quando algum status é reduzido."
+    },
+    "strong-jaw": {
+        "original": "Boosts the power of biting moves.",
+        "traduzido": "Aumenta o poder de golpes de mordida."
+    },
+    "refrigerate": {
+        "original": "Normal-type moves become Ice-type and gain power.",
+        "traduzido": "Golpes do tipo Normal se tornam do tipo Gelo e ganham poder."
+    },
+    "sweet-veil": {
+        "original": "Prevents ally Pokémon from falling asleep.",
+        "traduzido": "Impede que Pokémon aliados adormeçam."
+    },
+    "stance-change": {
+        "original": "Allows the Pokémon to change between Shield Forme and Blade Forme.",
+        "traduzido": "Permite que o Pokémon alterne entre as formas Escudo e Lâmina."
+    },
+    "gale-wings": {
+        "original": "Gives priority to Flying-type moves when HP is full.",
+        "traduzido": "Concede prioridade a golpes do tipo Voador quando o HP está cheio." 
+    },
+    "mega-launcher": {
+        "original": "Strengthens aura and pulse moves to 1.5× their power.",
+        "traduzido": "Fortalece golpes do tipo aura e pulso para 1,5× do seu poder."
+    },
+    "grass-pelt": {
+        "original": "Boosts Defense while grassy terrain is in effect.",
+        "traduzido": "Aumenta a Defesa enquanto o terreno de grama estiver ativo."
+    },
+    "symbiosis": {
+        "original": "Passes the bearer's held item to an ally when the ally uses up its item.",
+        "traduzido": "Passa o item segurado para um aliado quando o aliado consome seu item."
+    },
+    "tough-claws": {
+        "original": "Strengthens moves that make contact to 1.33× their power.",
+        "traduzido": "Fortalece golpes de contato para 1,33× do seu poder."
+    },
+    "pixilate": {
+        "original": "Turns the bearer's normal-type moves into fairy moves. Moves changed by this ability have 1.3× their power.",
+        "traduzido": "Transforma os golpes do tipo Normal do portador em golpes do tipo Fada. Golpes alterados por esta habilidade têm 1,3× do seu poder."
+    },
+    "gooey": {
+        "original": "Lowers attacking Pokémon's Speed by one stage on contact.",
+        "traduzido": "Reduz a Velocidade do Pokémon atacante em um estágio ao fazer contato."
+    },
+    "aerilate": {
+        "original": "Turns the bearer's normal-type moves into flying-type moves. Moves changed by this ability have 1.3× their power.",
+        "traduzido": "Transforma os golpes do tipo Normal do portador em golpes do tipo Voador. Golpes alterados por esta habilidade têm 1,3× do seu poder."
+    },
+    "parental-bond": {
+        "original": "Lets the bearer hit twice with damaging moves. The second hit has half power.",
+        "traduzido": "Permite que o portador acerte duas vezes com golpes causadores de dano. O segundo acerto tem metade do poder."
+    },
+    "dark-aura": {
+        "original": "Strengthens dark moves for all friendly and opposing Pokémon.",
+        "traduzido": "Fortalece golpes do tipo Sombrio para todos os Pokémon em campo, aliados e oponentes."
+    },
+    "fairy-aura": {
+        "original": "Strengthens fairy moves for all friendly and opposing Pokémon.",
+        "traduzido": "Fortalece golpes do tipo Fada para todos os Pokémon em campo, aliados e oponentes."
+    },
+    "aura-break": {
+        "original": "While this Pokémon is on the field, dark aura and fairy aura weaken moves of their respective types to 2/3 their power, rather than strengthening them.",
+        "traduzido": "Enquanto este Pokémon estiver em campo, Aura Sombria e Aura Fada enfraquecem golpes de seus respectivos tipos para 2/3 do poder, em vez de fortalecê-los."    
+    },
+   "shields-down": {
+        "original": "When this Pokémon enters battle and at the end of each turn, if its HP is 50% or above, it changes into Meteor Form; otherwise, it changes into Core Form. In Meteor Form, it cannot be given a major status ailment (though existing ones are not cured), cannot become drowsy from yawn, and cannot use rest (which will simply fail). This ability cannot be copied, replaced, or nullified. This ability only takes effect for Minior.",
+        "traduzido": "Quando este Pokémon entra em batalha e ao final de cada turno, se seus PS estiverem em 50% ou mais, ele muda para a Forma Meteoro; caso contrário, muda para a Forma Núcleo. Na Forma Meteoro, ele não pode receber alterações de status principais (embora as existentes não sejam curadas), não pode ficar sonolento por Bocejo e não pode usar Descanso (que simplesmente falhará). Esta habilidade não pode ser copiada, substituída ou anulada. Esta habilidade só tem efeito para Minior."
+    },
+    "stakeout": {
+        "original": "This Pokémon's moves have double power against Pokémon that switched in this turn.",
+        "traduzido": "Os golpes deste Pokémon têm o dobro de poder contra Pokémon que entraram em campo neste turno."
+    },
+    "water-bubble": {
+        "original": "When this Pokémon is hit by a Fire move, the damage is halved. When this Pokémon uses a Water move, the power is doubled. This Pokémon cannot be burned, and if it becomes burned, the burn is immediately cured.",
+        "traduzido": "Quando este Pokémon é atingido por um golpe do tipo Fogo, o dano é reduzido pela metade. Quando usa um golpe do tipo Água, o poder é dobrado. Este Pokémon não pode ser queimado e, se for, a queimadura é curada imediatamente."
+    },
+    "steelworker": {
+        "original": "This Pokémon's Steel moves have 1.5× power.",
+        "traduzido": "Os golpes do tipo Aço deste Pokémon têm 1,5× do poder."
+    },
+    "berserk": {
+        "original": "Whenever this Pokémon takes damage from a move that causes its HP to drop below 50%, its Special Attack rises by one stage.",
+        "traduzido": "Sempre que este Pokémon sofre dano de um golpe que faz seus PS caírem abaixo de 50%, seu Ataque Especial aumenta em um estágio."
+    },
+    "slush-rush": {
+        "original": "During Hail, this Pokémon has double Speed.",
+        "traduzido": "Durante granizo, este Pokémon tem o dobro de Velocidade."
+    },
+    "long-reach": {
+        "original": "A move used by this Pokémon will not make contact.",
+        "traduzido": "Um golpe usado por este Pokémon não fará contato."
+    },
+    "liquid-voice": {
+        "original": "When this Pokémon uses a move that is sound-based, that move's type is Water.",
+        "traduzido": "Quando este Pokémon usa um golpe baseado em som, o tipo do golpe se torna Água."
+    },
+    "triage": {
+        "original": "This Pokémon's healing moves have their priority increased by 3.",
+        "traduzido": "Os golpes de cura deste Pokémon têm sua prioridade aumentada em 3."
+    },
+    "galvanize": {
+        "original": "When this Pokémon uses a Normal moves, that move is Electric its power is 1.2×.",
+        "traduzido": "Quando este Pokémon usa um golpe do tipo Normal, ele se torna do tipo Elétrico e tem 1,2× do poder."
+    },
+    "surge-surfer": {
+        "original": "Doubles this Pokémon's Speed on Electric Terrain.",
+        "traduzido": "Dobra a Velocidade deste Pokémon em Terreno Elétrico."
+    },
+    "schooling": {
+        "original": "If this Pokémon is a wishiwashi and level 20 or above, then when it enters battle and at the start of each turn, it becomes Schooling Form if its HP is 25% or higher and Solo Form otherwise. This ability cannot be replaced, copied, or nullified.",
+        "traduzido": "Se este Pokémon for um Wishiwashi de nível 20 ou superior, então ao entrar em batalha e no início de cada turno, ele assume a Forma Cardume se seus PS estiverem em 25% ou mais, e a Forma Solitária caso contrário. Esta habilidade não pode ser substituída, copiada ou anulada."
+    },
+    "disguise": {
+        "original": "If this Pokémon is in its Disguised Form and takes damage from a move, it switches to its Busted Form and the damage is prevented. Other effects are not prevented. This ability cannot be copied or replaced. This ability only takes effect for Mimikyu.",
+        "traduzido": "Se este Pokémon estiver na Forma Disfarçada e sofrer dano de um golpe, ele muda para a Forma Revelada e o dano é prevenido. Outros efeitos não são prevenidos. Esta habilidade não pode ser copiada ou substituída. Esta habilidade só tem efeito para Mimikyu."
+    },
+    "battle-bond": {
+        "original": "Transforms this Pokémon into Ash-Greninja after fainting an opponent. Water Shuriken's power is 20 and always hits three times. This ability cannot be copied or replaced. This ability only takes effect for Greninja.",
+        "traduzido": "Transforma este Pokémon em Ash-Greninja após derrotar um oponente. Shuriken de Água passa a ter poder 20 e sempre acerta três vezes. Esta habilidade não pode ser copiada ou substituída. Esta habilidade só tem efeito para Greninja."
+    },
+    "power-construct": {
+        "original": "Transforms 10% or 50% Zygarde into Complete Forme when its HP is below 50%. This ability cannot be copied or replaced. This ability only takes effect for Zygarde.",
+        "traduzido": "Transforma Zygarde 10% ou 50% na Forma Completa quando seus PS estiverem abaixo de 50%. Esta habilidade não pode ser copiada ou substituída. Esta habilidade só tem efeito para Zygarde."
+    },
+    "corrosion": {
+        "original": "This Pokémon's moves and item ignore the usual immunity of Poison and Steel Pokémon when attempting to inflict poison.",
+        "traduzido": "Os golpes e itens deste Pokémon ignoram a imunidade usual de Pokémon do tipo Veneno e Aço ao tentar causar envenenamento."
+    },
+    "comatose": {
+        "original": "This Pokémon always acts as though it were Asleep. It cannot be given another status ailment; it's unaffected by yawn; it can use sleep talk; and so on.",
+        "traduzido": "Este Pokémon sempre age como se estivesse Dormindo. Não pode receber outro status, é imune a Bocejo, pode usar Fala Sonâmbula, entre outros efeitos."
+    },
+    "queenly-majesty": {
+        "original": "When an opposing Pokémon attempts to use a move that targets this Pokémon or an ally, and that move has priority, it will fail.",
+        "traduzido": "Quando um Pokémon oponente tenta usar um golpe com prioridade que tenha como alvo este Pokémon ou um aliado, o golpe falha."    
+    },    
+    "innards-out": {
+        "original": "When this Pokémon faints from an opponent's move, that opponent takes damage equal to the HP this Pokémon had remaining.",
+        "traduzido": "Quando este Pokémon desmaia por causa de um golpe do oponente, o oponente sofre dano igual à quantidade de PS que este Pokémon ainda tinha."
+    },
+    "dancer": {
+        "original": "Whenever another Pokémon uses a dance move, this Pokémon will use the same move immediately afterwards.",
+        "traduzido": "Sempre que outro Pokémon usar um golpe de dança, este Pokémon usará o mesmo golpe imediatamente em seguida."
+    },
+    "battery": {
+        "original": "Ally Pokémon's moves have their power increased to 1.3×.",
+        "traduzido": "Os golpes dos Pokémon aliados têm seu poder aumentado para 1,3×."
+    },
+    "fluffy": {
+        "original": "Damage from contact moves is halved. Damage from Fire moves is doubled.",
+        "traduzido": "O dano de golpes de contato é reduzido pela metade. O dano de golpes do tipo Fogo é dobrado."
+    },
+    "dazzling": {
+        "original": "When an opposing Pokémon attempts to use a move that targets this Pokémon or an ally, and that move has priority, it will fail.",
+        "traduzido": "Quando um Pokémon oponente tenta usar um golpe com prioridade que tenha como alvo este Pokémon ou um aliado, o golpe falha."
+    },
+    "soul-heart": {
+        "original": "This Pokémon's Special Attack rises by one stage every time any Pokémon faints.",
+        "traduzido": "O Ataque Especial deste Pokémon aumenta em um estágio sempre que qualquer Pokémon desmaia."
+    },
+    "tangling-hair": {
+        "original": "When this Pokémon takes regular damage from a contact move, the attacking Pokémon's Speed lowers by one stage.",
+        "traduzido": "Quando este Pokémon sofre dano normal de um golpe de contato, a Velocidade do Pokémon atacante é reduzida em um estágio."
+    },
+    "receiver": {
+        "original": "When an ally faints, this Pokémon gains its Ability.",
+        "traduzido": "Quando um aliado desmaia, este Pokémon herda a habilidade dele."
+    },
+    "power-of-alchemy": {
+        "original": "When an ally faints, this Pokémon gains its Ability.",
+        "traduzido": "Quando um aliado desmaia, este Pokémon herda a habilidade dele."
+    },
+    "beast-boost": {
+        "original": "Raises this Pokémon's highest stat by one stage when it faints another Pokémon.",
+        "traduzido": "Aumenta em um estágio o maior atributo deste Pokémon quando ele faz outro Pokémon desmaiar."
+    },
+    "rks-system": {
+        "original": "Changes this Pokémon's type to match its held Memory. This ability cannot be copied, replaced, or nullified. This ability only takes effect for Silvally.",
+        "traduzido": "Muda o tipo deste Pokémon para coincidir com o tipo da Memória que ele estiver segurando. Esta habilidade não pode ser copiada, substituída ou anulada. Esta habilidade só tem efeito para Silvally."
+    },
+    "electric-surge": {
+        "original": "When this Pokémon enters battle, it changes the terrain to electric terrain.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele muda o terreno para Terreno Elétrico."
+    },
+    "psychic-surge": {
+        "original": "When this Pokémon enters battle, it changes the terrain to psychic terrain.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele muda o terreno para Terreno Psíquico."
+    },
+    "misty-surge": {
+        "original": "When this Pokémon enters battle, it changes the terrain to misty terrain.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele muda o terreno para Terreno Nebuloso."
+    },
+    "grassy-surge": {
+        "original": "When this Pokémon enters battle, it changes the terrain to grassy terrain.",
+        "traduzido": "Quando este Pokémon entra em batalha, ele muda o terreno para Terreno de Grama."
+    },
+    "full-metal-body": {
+        "original": "This Pokémon's stats cannot be lowered by other Pokémon's moves or abilities. This effect only applies to normal stat modifications and not more exotic effects such as topsy turvy or power swap. This Ability is not bypassed by mold breaker, teravolt, or turboblaze.",
+        "traduzido": "Os atributos deste Pokémon não podem ser reduzidos por golpes ou habilidades de outros Pokémon. Este efeito se aplica apenas a modificações normais de atributos e não a efeitos exóticos como Viravolta ou Troca de Poder. Esta habilidade não é ignorada por Quebra-Moldes, Teravolt ou Turbochama."
+    },
+    "shadow-shield": {
+        "original": "When this Pokémon has full HP, regular damage (not fixed damage!) from moves is halved. This ability cannot be nullified.",
+        "traduzido": "Quando este Pokémon está com os PS cheios, o dano normal (não fixo!) de golpes é reduzido pela metade. Esta habilidade não pode ser anulada."
+    },
+    "prism-armor": {
+        "original": "Super-effective damage this Pokémon takes is reduced to 0.75×. This Ability is not bypassed by mold breaker, teravolt, or turboblaze.",
+        "traduzido": "O dano super eficaz que este Pokémon recebe é reduzido para 0,75×. Esta habilidade não é ignorada por Quebra-Moldes, Teravolt ou Turbochama."
+    },
+    "neuroforce": {
+        "original": "Increases super-effective damage dealt to 1.25×.",
+        "traduzido": "Aumenta o dano super eficaz causado para 1,25×."    
+    },
+    "intrepid-sword": {
+        "original": "Boosts the Pokémon’s Attack stat the first time the Pokémon enters a battle.",
+        "traduzido": "Aumenta o Ataque do Pokémon na primeira vez que ele entra em batalha."
+    },
+    "dauntless-shield": {
+        "original": "Boosts the Pokémon’s Defense stat the first time the Pokémon enters a battle.",
+        "traduzido": "Aumenta a Defesa do Pokémon na primeira vez que ele entra em batalha."
+    },
+    "libero": {
+        "original": "Changes the Pokémon’s type to the type of the move it’s about to use. This works only once each time the Pokémon enters battle.",
+        "traduzido": "Muda o tipo do Pokémon para o tipo do golpe que ele está prestes a usar. Funciona apenas uma vez por entrada em batalha."
+    },
+    "ball-fetch": {
+        "original": "At any time after the first Poké Ball is thrown and fails to catch a Pokémon, at the end of a turn, if a Pokémon with Ball Fetch is on the field and not holding another item, it will pick up the same type of ball as the first one thrown.",
+        "traduzido": "Após a primeira Poké Bola ser lançada e falhar em capturar um Pokémon, ao final de um turno, se um Pokémon com Busca de Bola estiver em campo e não estiver segurando outro item, ele pegará uma bola do mesmo tipo da primeira lançada."
+    },
+    "cotton-down": {
+        "original": "When the Pokémon is hit by an attack, it scatters cotton fluff around and lowers the Speed stats of all Pokémon except itself.",
+        "traduzido": "Quando o Pokémon é atingido por um golpe, espalha fiapos de algodão e reduz a Velocidade de todos os Pokémon, exceto ele mesmo."
+    },
+    "propeller-tail": {
+        "original": "Ignores the effects of opposing Pokémon’s Abilities and moves that draw in moves.",
+        "traduzido": "Ignora os efeitos de habilidades e golpes dos oponentes que atraem golpes."
+    },
+    "mirror-armor": {
+        "original": "Bounces back only the stat-lowering effects that the Pokémon receives.",
+        "traduzido": "Reflete apenas os efeitos que reduzem atributos recebidos pelo Pokémon."
+    },
+    "gulp-missile": {
+        "original": "When the Pokémon uses Surf or Dive, it will come back with prey. When it takes damage, it will spit out the prey to attack.",
+        "traduzido": "Quando o Pokémon usa Surfar ou Mergulho, ele retorna com uma presa. Ao sofrer dano, cospe a presa para atacar."
+    },
+    "stalwart": {
+        "original": "Ignores the effects of opposing Pokémon’s Abilities and moves that draw in moves.",
+        "traduzido": "Ignora os efeitos de habilidades e golpes dos oponentes que atraem golpes."
+    },
+    "steam-engine": {
+        "original": "Raises the user's Speed by three stages when it is hit by a Fire- or Water-type attack. The attack still deals damage.",
+        "traduzido": "Aumenta a Velocidade do usuário em três estágios ao ser atingido por um golpe do tipo Fogo ou Água. O golpe ainda causa dano."
+    },
+    "punk-rock": {
+        "original": "Boosts the power of sound-based moves. The Pokémon also takes half the damage from these kinds of moves.",
+        "traduzido": "Aumenta o poder de golpes baseados em som. O Pokémon também recebe metade do dano desses golpes."
+    },
+    "sand-spit": {
+        "original": "The Pokémon creates a sandstorm when it’s hit by an attack.",
+        "traduzido": "O Pokémon cria uma tempestade de areia ao ser atingido por um golpe."
+    },
+    "ice-scales": {
+        "original": "The Pokémon is protected by ice scales, which halve the damage taken from special moves.",
+        "traduzido": "O Pokémon é protegido por escamas de gelo, que reduzem pela metade o dano recebido de golpes especiais."
+    },
+    "ripen": {
+        "original": "Ripens Berries and doubles their effect.",
+        "traduzido": "Amadurece as Frutas e dobra seus efeitos."
+    },
+    "ice-face": {
+        "original": "When an Eiscue that's in its Ice Face form is hit by a physical move, it takes no damage and changes into its Noice Face form. If a hailstorm or snowstorm begins while Eiscue is in its Noice Face form, or if it is sent out in its Noice Face form during hail, it will immediately revert to its Ice Face form.",
+        "traduzido": "Quando um Eiscue na forma Cara de Gelo é atingido por um golpe físico, ele não sofre dano e muda para a forma Cara de Gelo Quebrado. Se uma tempestade de granizo começar enquanto estiver nessa forma, ou se for enviado ao campo durante granizo, ele retorna imediatamente à forma Cara de Gelo."
+    },
+    "power-spot": {
+        "original": "The power of moves used by the allies of the Pokémon with Power Spot is increased by 30%.",
+        "traduzido": "O poder dos golpes usados pelos aliados do Pokémon com Ponto de Poder é aumentado em 30%."
+    },
+    "mimicry": {
+        "original": "Changes the Pokémon’s type depending on the terrain.",
+        "traduzido": "Muda o tipo do Pokémon dependendo do terreno."
+    },
+    "screen-cleaner": {
+        "original": "When the Pokémon enters a battle, the effects of Light Screen, Reflect, and Aurora Veil are nullified for both opposing and ally Pokémon.",
+        "traduzido": "Quando o Pokémon entra em batalha, os efeitos de Barreira de Luz, Refletir e Véu Aurora são anulados para todos os Pokémon em campo, aliados e oponentes."
+    },
+    "steely-spirit": {
+        "original": "Powers up the Steel-type moves of the Pokémon and its allies.",
+        "traduzido": "Aumenta o poder dos golpes do tipo Aço do Pokémon e de seus aliados."
+    },
+    "perish-body": {
+        "original": "When the Pokémon with Perish Body is hit with a contact move, both the attacker and the Pokémon with Perish Body will faint in three turns.",
+        "traduzido": "Quando o Pokémon com Corpo Periclitante é atingido por um golpe de contato, tanto ele quanto o atacante desmaiarão em três turnos."
+    },
+    "wandering-spirit": {
+        "original": "The Pokémon exchanges Abilities with a Pokémon that hits it with a move that makes direct contact.",
+        "traduzido": "O Pokémon troca de habilidade com o Pokémon que o atingir com um golpe de contato direto."
+    },
+    "gorilla-tactics": {
+        "original": "Boosts the Pokémon’s Attack stat but only allows the use of the first selected move.",
+        "traduzido": "Aumenta o Ataque do Pokémon, mas só permite o uso do primeiro golpe selecionado."    
+    },
+    "neutralizing-gas": {
+        "original": "While the Pokémon is in the battle, the effects of all other Pokémon’s Abilities will be nullified or will not be triggered.",
+        "traduzido": "Enquanto o Pokémon estiver em batalha, os efeitos das habilidades de todos os outros Pokémon serão anulados ou não serão ativados."
+    },
+    "pastel-veil": {
+        "original": "Prevents the Pokémon and its teammates from being poisoned. It also cures teammates of poisoning when it enters the battlefield.",
+        "traduzido": "Impede que o Pokémon e seus aliados sejam envenenados. Também cura aliados que estejam envenenados ao entrar em campo."
+    },
+    "hunger-switch": {
+        "original": "The Pokémon changes its form, alternating between its Full Belly Mode and Hangry Mode after the end of every turn.",
+        "traduzido": "O Pokémon alterna entre as formas Barriga Cheia e Fome ao final de cada turno."
+    },
+    "quick-draw": {
+        "original": "If a Pokémon with this Ability selects a damaging move, it has a 30% chance of going first in its priority bracket.",
+        "traduzido": "Se um Pokémon com esta habilidade escolher um golpe ofensivo, há 30% de chance de agir primeiro dentro da sua prioridade."
+    },
+    "unseen-fist": {
+        "original": "If the Pokémon uses moves that make direct contact, it can attack the target even if the target protects itself.",
+        "traduzido": "Se o Pokémon usar golpes de contato direto, ele pode atingir o alvo mesmo que esteja se protegendo."
+    },
+    "curious-medicine": {
+        "original": "When the Pokémon enters a battle, it scatters medicine from its shell, which removes all stat changes from allies.",
+        "traduzido": "Ao entrar em batalha, o Pokémon espalha um remédio de sua carapaça que remove todas as alterações de atributos dos aliados."
+    },
+    "transistor": {
+        "original": "Increases the power of Electric-type moves used by this Pokémon by 50%.",
+        "traduzido": "Aumenta em 50% o poder dos golpes do tipo Elétrico usados por este Pokémon."
+    },
+    "dragons-maw": {
+        "original": "Increases the power of Dragon-type moves used by this Pokémon by 50%.",
+        "traduzido": "Aumenta em 50% o poder dos golpes do tipo Dragão usados por este Pokémon."
+    },
+    "chilling-neigh": {
+        "original": "When the Pokémon knocks out a target, it utters a chilling neigh, which boosts its Attack stat.",
+        "traduzido": "Ao derrotar um alvo, o Pokémon relincha de forma arrepiante, aumentando seu Ataque."
+    },
+    "grim-neigh": {
+        "original": "When the Pokémon knocks out a target, it utters a terrifying neigh, which boosts its Sp. Atk stat.",
+        "traduzido": "Ao derrotar um alvo, o Pokémon relincha de forma assustadora, aumentando seu Ataque Especial."
+    },
+    "lingering-aroma": {
+        "original": "Contact with the Pokémon changes the attacker’s Ability to Lingering Aroma.",
+        "traduzido": "O contato com o Pokémon muda a habilidade do atacante para Aroma Persistente."
+    },
+    "seed-sower": {
+        "original": "Turns the ground into Grassy Terrain when the Pokémon is hit by an attack.",
+        "traduzido": "Transforma o campo em Terreno de Grama quando o Pokémon é atingido por um golpe."
+    },
+    "thermal-exchange": {
+        "original": "Boosts the Attack stat when the Pokémon is hit by a Fire-type move. The Pokémon also cannot be burned.",
+        "traduzido": "Aumenta o Ataque quando o Pokémon é atingido por um golpe do tipo Fogo. O Pokémon também não pode ser queimado."
+    },
+    "anger-shell": {
+        "original": "When an attack causes its HP to drop to half or less, the Pokémon gets angry. This lowers its Defense and Sp. Def stats but boosts its Attack, Sp. Atk, and Speed stats.",
+        "traduzido": "Quando um golpe faz seus PS caírem para metade ou menos, o Pokémon fica furioso. Isso reduz sua Defesa e Defesa Especial, mas aumenta seu Ataque, Ataque Especial e Velocidade."
+    },
+    "purifying-salt": {
+        "original": "The Pokémon’s pure salt protects it from status conditions and halves the damage taken from Ghost-type moves.",
+        "traduzido": "O sal puro do Pokémon o protege de condições de status e reduz pela metade o dano recebido de golpes do tipo Fantasma."
+    },
+    "well-baked-body": {
+        "original": "The Pokémon takes no damage when hit by Fire-type moves. Instead, its Defense stat is sharply boosted.",
+        "traduzido": "O Pokémon não sofre dano ao ser atingido por golpes do tipo Fogo. Em vez disso, sua Defesa é aumentada drasticamente."
+    },
+    "wind-rider": {
+        "original": "Boosts the Pokémon’s Attack stat if Tailwind takes effect or if the Pokémon is hit by a wind move. The Pokémon also takes no damage from wind moves.",
+        "traduzido": "Aumenta o Ataque do Pokémon se Vento de Cauda estiver ativo ou se ele for atingido por um golpe de vento. O Pokémon também não sofre dano desses golpes."
+    },
+    "guard-dog": {
+        "original": "Boosts the Pokémon’s Attack stat if intimidated. Moves and items that would force the Pokémon to switch out also fail to work.",
+        "traduzido": "Aumenta o Ataque do Pokémon se ele for intimidado. Golpes e itens que o forçariam a sair de campo falham."
+    },
+    "rocky-payload": {
+        "original": "Increases the power of Rock-type moves used by this Pokémon by 50%.",
+        "traduzido": "Aumenta em 50% o poder dos golpes do tipo Rocha usados por este Pokémon."
+    },
+    "wind-power": {
+        "original": "The Pokémon becomes charged when it is hit by a wind move, boosting the power of the next Electric-type move the Pokémon uses.",
+        "traduzido": "O Pokémon fica carregado ao ser atingido por um golpe de vento, aumentando o poder do próximo golpe do tipo Elétrico que usar."
+    },
+    "zero-to-hero": {
+        "original": "The Pokémon transforms into its Hero Form when it switches out.",
+        "traduzido": "O Pokémon se transforma em sua Forma Heróica ao ser retirado de campo."
+    },
+    "commander": {
+        "original": "When the Pokémon enters a battle, it goes inside the mouth of an ally Dondozo if one is on the field. The Pokémon then issues commands from there.",
+        "traduzido": "Ao entrar em batalha, o Pokémon entra na boca de um aliado Dondozo, se houver um em campo. A partir daí, ele passa a emitir comandos."
+    },
+    "electromorphosis": {
+        "original": "The Pokémon becomes charged when it takes damage, boosting the power of the next Electric-type move the Pokémon uses.",
+        "traduzido": "O Pokémon fica carregado ao sofrer dano, aumentando o poder do próximo golpe do tipo Elétrico que usar."
+    },
+    "protosynthesis": {
+        "original": "Boosts the Pokémon’s most proficient stat in harsh sunlight or if the Pokémon is holding Booster Energy.",
+        "traduzido": "Aumenta o atributo mais forte do Pokémon sob sol intenso ou se estiver segurando Energia de Impulso."
+    },
+    "quark-drive": {
+        "original": "Boosts the Pokémon’s most proficient stat on Electric Terrain or if the Pokémon is holding Booster Energy.",
+        "traduzido": "Aumenta o atributo mais forte do Pokémon em Terreno Elétrico ou se estiver segurando Energia de Impulso."
+    },
+    "good-as-gold": {
+        "original": "A body of pure, solid gold gives the Pokémon full immunity to other Pokémon’s status moves.",
+        "traduzido": "Um corpo de ouro puro e sólido dá ao Pokémon imunidade total contra golpes de status de outros Pokémon."
+    },
+    "vessel-of-ruin": {
+        "original": "The power of the Pokémon’s ruinous vessel lowers the Sp. Atk stats of all Pokémon except itself.",
+        "traduzido": "O poder do recipiente ruinoso do Pokémon reduz o Ataque Especial de todos os Pokémon, exceto ele mesmo."
+    },
+    "sword-of-ruin": {
+        "original": "The power of the Pokémon’s ruinous sword lowers the Defense stats of all Pokémon except itself.",
+        "traduzido": "O poder da espada ruinosa do Pokémon reduz a Defesa de todos os Pokémon, exceto ele mesmo."
+    },
+    "tablets-of-ruin": {
+        "original": "The power of the Pokémon’s ruinous wooden tablets lowers the Attack stats of all Pokémon except itself.",
+        "traduzido": "O poder das tábuas ruinosas do Pokémon reduz o Ataque de todos os Pokémon, exceto ele mesmo."    
+    },
+    "beads-of-ruin": {
+        "original": "The power of the Pokémon’s ruinous beads lowers the Sp. Def stats of all Pokémon except itself.",
+        "traduzido": "O poder das contas ruinosas do Pokémon reduz a Defesa Especial de todos os Pokémon, exceto ele mesmo."
+    },
+    "orichalcum-pulse": {
+        "original": "Turns the sunlight harsh when the Pokémon enters a battle. The ancient pulse thrumming through the Pokémon also boosts its Attack stat in harsh sunlight.",
+        "traduzido": "Transforma o clima em sol escaldante quando o Pokémon entra em batalha. A pulsação ancestral que vibra no Pokémon também aumenta seu Ataque sob sol escaldante."
+    },
+    "hadron-engine": {
+        "original": "Turns the ground into Electric Terrain when the Pokémon enters a battle. The futuristic engine within the Pokémon also boosts its Sp. Atk stat on Electric Terrain.",
+        "traduzido": "Transforma o campo em Terreno Elétrico quando o Pokémon entra em batalha. O motor futurista dentro do Pokémon também aumenta seu Ataque Especial em Terreno Elétrico."
+    },
+    "opportunist": {
+        "original": "If an opponent’s stat is boosted, the Pokémon seizes the opportunity to boost the same stat for itself.",
+        "traduzido": "Se um atributo do oponente for aumentado, o Pokémon aproveita a oportunidade para aumentar o mesmo atributo para si."
+    },
+    "cud-chew": {
+        "original": "When the Pokémon eats a Berry, it will regurgitate that Berry at the end of the next turn and eat it one more time.",
+        "traduzido": "Quando o Pokémon come uma Fruta, ele a regurgita ao final do próximo turno e a consome novamente."
+    },
+    "sharpness": {
+        "original": "Increases the power of all 'slicing' moves by 50%.",
+        "traduzido": "Aumenta em 50% o poder de todos os golpes cortantes."
+    },
+    "supreme-overlord": {
+        "original": "When the Pokémon enters a battle, its Attack and Sp. Atk stats are slightly boosted for each of the allies in its party that have already been defeated.",
+        "traduzido": "Quando o Pokémon entra em batalha, seus atributos de Ataque e Ataque Especial são ligeiramente aumentados para cada aliado da equipe que já foi derrotado."
+    },
+    "costar": {
+        "original": "When the Pokémon enters a battle, it copies an ally’s stat changes.",
+        "traduzido": "Quando o Pokémon entra em batalha, ele copia as alterações de atributos de um aliado."
+    },
+    "toxic-debris": {
+        "original": "Scatters poison spikes at the feet of the opposing team when the Pokémon takes damage from physical moves.",
+        "traduzido": "Espalha espinhos venenosos aos pés da equipe adversária quando o Pokémon sofre dano de golpes físicos."
+    },
+    "armor-tail": {
+        "original": "The mysterious tail covering the Pokémon’s head makes opponents unable to use priority moves against the Pokémon or its allies.",
+        "traduzido": "A cauda misteriosa que cobre a cabeça do Pokémon impede que oponentes usem golpes com prioridade contra ele ou seus aliados."
+    },
+    "earth-eater": {
+        "original": "If hit by a Ground-type move, the Pokémon has its HP restored instead of taking damage.",
+        "traduzido": "Se for atingido por um golpe do tipo Terrestre, o Pokémon recupera seus PS em vez de sofrer dano."
+    },
+    "mycelium-might": {
+        "original": "The Pokémon will always act more slowly when using status moves, but these moves will be unimpeded by the Ability of the target.",
+        "traduzido": "O Pokémon sempre agirá mais lentamente ao usar golpes de status, mas esses golpes não serão impedidos pela habilidade do alvo."
+    },
+    "minds-eye": {
+        "original": "Mind's Eye enables the Pokémon with this Ability to hit Ghost-type Pokémon with damage-dealing Normal- and Fighting-type moves. It also prevents other Pokémon from lowering the Pokémon's accuracy and ignores changes to the opponents' evasion.",
+        "traduzido": "Olho Mental permite que o Pokémon com essa habilidade acerte Pokémon do tipo Fantasma com golpes ofensivos do tipo Normal e Lutador. Também impede que outros Pokémon reduzam sua precisão e ignora alterações na evasão dos oponentes."
+    },
+    "supersweet-syrup": {
+        "original": "A sickly sweet scent spreads across the field the first time the Pokémon enters a battle, lowering the evasiveness of opposing Pokémon.",
+        "traduzido": "Um aroma doce e enjoativo se espalha pelo campo na primeira vez que o Pokémon entra em batalha, reduzindo a evasão dos Pokémon oponentes."
+    },
+    "hospitality": {
+        "original": "When the Pokémon enters a battle, it showers its ally with hospitality, restoring a small amount of the ally's HP.",
+        "traduzido": "Quando o Pokémon entra em batalha, ele demonstra hospitalidade ao aliado, restaurando uma pequena quantidade dos seus PS."
+    },
+    "toxic-chain": {
+        "original": "The power of the Pokémon's toxic chain may badly poison any target the Pokémon hits with a move.",
+        "traduzido": "O poder da corrente tóxica do Pokémon pode envenenar gravemente qualquer alvo atingido por seus golpes."
+    },
+    "embody-aspect": {
+        "original": "Embody Aspect boosts a particular stat, depending on the form of a Terastallized Ogerpon",
+        "traduzido": "Aspecto Manifestado aumenta um atributo específico, dependendo da forma do Ogerpon Terastalizado."
+    },
+    "tera-shift": {
+        "original": "When the Pokémon enters a battle, it absorbs the energy around itself and transforms into its Terastal Form.",
+        "traduzido": "Quando o Pokémon entra em batalha, ele absorve a energia ao seu redor e se transforma em sua Forma Terastal."
+    },
+    "tera-shell": {
+        "original": "The Pokémon’s shell contains the powers of each type. All damage-dealing moves that hit the Pokémon when its HP is full will not be very effective.",
+        "traduzido": "A carapaça do Pokémon contém os poderes de cada tipo. Todos os golpes ofensivos que o atingirem com os PS cheios não serão muito eficazes."
+    },
+    "teraform-zero": {
+        "original": "When Terapagos changes into its Stellar Form, it uses its hidden powers to eliminate all effects of weather and terrain, reducing them to zero.",
+        "traduzido": "Quando Terapagos muda para sua Forma Estelar, ele usa seus poderes ocultos para eliminar todos os efeitos de clima e terreno, reduzindo-os a zero."
+    },
+    "poison-puppeteer": {
+        "original": "When a Pokémon is poisoned by any of Pecharunt's moves, it will also become confused.",
+        "traduzido": "Quando um Pokémon é envenenado por qualquer golpe de Pecharunt, ele também fica confuso."
+    }
+}
